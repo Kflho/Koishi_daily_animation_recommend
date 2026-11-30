@@ -61,6 +61,9 @@ yarn start
 
 插件数据用两份本机小工具准备（Excel → JS 数组、Excel → enazo 题库）。工具不随仓库走，转换出来的数据才提交，说明见 [`docs/dev-tools.md`](docs/dev-tools.md)。
 
+推荐数据与插件分开发布：数据由 `sc_04` 的 `export_recommenders.py` 拉 Bangumi 收藏生成，
+同步到实例的 data 目录，插件只读文件、不联网，说明见 [`CLAUDE.md`](CLAUDE.md) 的「推荐数据」一节。
+
 仓库开发和日常使用共用这一份，开发专用文件靠 `.gitignore` 排除，不另开镜像仓库。
 
 ## 已知限制
